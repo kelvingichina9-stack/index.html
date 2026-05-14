@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    list-style: none;
+}
+
+body {
+    min-height: 100vh;
+    background: #f9fafb;
+    color: #111827;
+}
+
+.container {
+    width: min(1120px, calc(100% - 2rem));
+    margin: 0 auto;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+.brand {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.main-nav {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.main-nav a {
+    color: #b12424;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+    color: #111827;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.8rem 1.3rem;
+    border-radius: 999px;
+    font-weight: 600;
+    border: 1px solid transparent;
+}
+
+.btn-primary {
+    background: #111827;
+    color: #ffffff;
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+    opacity: 0.92;
+}
+
+@media (max-width: 720px) {
+    .header-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+.hero-section {
+    padding: 4rem 0;
+}
+
+.hero-inner {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 2rem 0;
+}
+
+.hero-copy .eyebrow {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.8rem;
+}
+
+.hero-copy h1 {
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    line-height: 1.05;
+    margin-bottom: 1.25rem;
+    color: #111827;
+}
+
+.hero-text {
+    max-width: 34rem;
+    line-height: 1.8;
+    color: #4b5563;
+    margin-bottom: 1.75rem;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #111827;
+    border-color: #d1d5db;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+}
+
+.hero-card {
+    position: relative;
+    width: min(380px, 100%);
+    padding: 2rem;
+    border-radius: 1.5rem;
+    background: linear-gradient(180deg, #ffffff 0%, #f3f4f6 100%);
+    box-shadow: 0 24px 80px rgba(17, 24, 39, 0.12);
+    overflow: hidden;
+}
+
+.hero-card-accent {
+    position: absolute;
+    top: -1rem;
+    right: -2rem;
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    background: rgba(59, 130, 246, 0.16);
+}
+
+.hero-card-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-card-content span {
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.75rem;
+}
+
+.hero-card-content h2 {
+    margin-bottom: 0.75rem;
+    font-size: 1.75rem;
+    color: #111827;
+}
+
+.hero-card-content p {
+    color: #4b5563;
+    line-height: 1.75;
+}
+
+.section-section {
+    padding: 3rem 0;
+}
+
+.section-section h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #111827;
+}
+
+.section-section p {
+    max-width: 700px;
+    line-height: 1.8;
+    color: #4b5563;
+}
+
+@media (max-width: 960px) {
+    .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-copy h1 {
+        font-size: clamp(2.75rem, 6vw, 3.5rem);
+    }
+
+    .hero-image {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 720px) {
+    .hero-section {
+        padding: 2.5rem 0;
+    }
+
+    .hero-card {
+        width: 100%;
+    }
+}
